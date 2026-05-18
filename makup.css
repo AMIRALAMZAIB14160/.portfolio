@@ -1,0 +1,79 @@
+/* 1. Global Reset & Body */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden; /* Prevents unwanted horizontal scrolling */
+    line-height: 1.6;
+}
+
+/* 2. Header & Nav - Simplified */
+#header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgb(128, 101, 107);
+    padding: 10px 0;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Remove the word-spacing: -60px; it breaks the text */
+.nav-list ul {
+    display: flex;
+    list-style: none;
+}
+
+.nav-list li {
+    margin-left: 20px;
+}
+
+/* 3. Hero Section - Flexbox instead of Floats */
+#hero {
+    background-color: rgb(17, 71, 116);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.hero-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+.hero-img {
+    position: relative;
+    /* Removed float: right */
+}
+
+/* 4. Responsive Services Grid */
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.service-item {
+    /* Removed height: 700px; let content define height */
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
